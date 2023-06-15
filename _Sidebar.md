@@ -1,3 +1,5 @@
+**Module 6 Repository Content Details:**
+
 **Module 4 project:** 
 _Reading a list of integers from a scanned input and saving them into a Linked List sorted from smallest to largest while making use of the collections framework._
 
